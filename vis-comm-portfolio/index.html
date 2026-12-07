@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grace McGlashan Vis Comm and Advocacy Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion, calm and editorial: a student design portfolio
+   IDEA   a printed portfolio book: white pages, each project its own colour section
+   PICTURE the work itself, large, starting with a hero spread of three finished pieces
+   COLOUR white and near-black; Align section in its own cream #f2e0c5, CATS in its navy #211d57 with orange
+   TYPE   Cormorant Garamond (echoes Align's Baskerville) + Figtree
+   LAYOUT name across the top, three-piece spread beneath; sections stack as full-width bands; one column on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#151515,#efebe4);--mute:light-dark(#5b5853,#a9a39a);--line:light-dark(#e4e0da,#2c2a27);--tile:light-dark(#f5f3ef,#1c1b19);--cream:light-dark(#f2e0c5,#2a241b);--creamink:light-dark(#1d1a16,#f2e0c5);--navy:#211d57;--orange:#e8553a;--teal:#2d8a92}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+p{margin:0 0 1em}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:12px max(5vw,16px)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;justify-content:space-between}
+nav b{font-family:"Cormorant Garamond",serif;font-size:21px;font-weight:600}
+nav div{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px}
+nav a{text-decoration:none;color:var(--mute);padding:6px 0}
+nav a:hover,nav a:focus-visible{color:var(--ink)}
+.hero{padding-bottom:clamp(28px,4vw,56px)}
+.hero h1{font-size:clamp(52px,9vw,112px);font-weight:500}
+.hero .sub{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:14px;color:var(--mute);font-size:17px}
+.spread{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:clamp(24px,4vw,44px);align-items:end}
+.spread img{width:100%;height:auto;border-radius:2px}
+figure{margin:0}
+figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.intro{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.intro h2{font-size:clamp(34px,4vw,46px);margin-bottom:18px}
+.intro p{font-size:17px;max-width:66ch}
+.manifesto{background:var(--ink);color:var(--bg)}
+.manifesto .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,5vw,72px)}
+.manifesto h2{font-size:clamp(34px,4vw,46px)}
+.manifesto .lead{font-family:"Cormorant Garamond",serif;font-size:clamp(28px,3.4vw,40px);line-height:1.15;margin-bottom:24px}
+.manifesto p{font-size:17px;max-width:64ch}
+.proj-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,5vw,72px);align-items:start}
+.proj-head h2{font-size:clamp(44px,6vw,76px);font-weight:500}
+.proj-head .kind{font-size:15px;margin-top:12px;opacity:.8}
+.proj-head p{font-size:17px;max-width:66ch}
+.align{background:var(--cream);color:var(--creamink)}
+.cats{background:var(--navy);color:#fff}
+.cats .kind,.cats figcaption{color:#c9c7e6}
+.cats h3 span{color:#f08a73}
+h3.sect{font-size:clamp(28px,3vw,36px);margin:clamp(40px,5vw,64px) 0 20px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+h3.sect small{font:500 15px Figtree,sans-serif;opacity:.75}
+.g{display:grid;gap:16px;align-items:start}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.shot{background:#fff;border-radius:2px;overflow:hidden;cursor:zoom-in;border:0;padding:0;width:100%;display:block}
+.shot img{width:100%}
+.shot:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.logos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.3fr);gap:16px;align-items:start}
+.logos .shot{display:flex;align-items:center;justify-content:center;padding:24px;height:clamp(170px,22vw,300px)}
+.logos .shot img{width:auto;height:auto;max-width:100%;max-height:calc(clamp(170px,22vw,300px) - 48px)}
+.logos .mock{padding:0;height:auto}
+.logos .mock img{width:100%;max-height:none}
+.evo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.evo .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.evo .pair{align-items:start}
+.evo h4{font-size:15px;font-weight:600;margin:0 0 10px}
+.note{font-size:14px;opacity:.8;margin-top:24px}
+.cats .shot{background:#fff}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+#lb{position:fixed;inset:0;z-index:20;background:rgba(10,10,10,.92);display:none;place-items:center;padding:56px 16px 16px}
+#lb.on{display:grid}
+#lb img{max-height:calc(100vh - 110px);max-width:min(1600px,100%);width:auto;object-fit:contain}
+#lb p{color:#ddd;font-size:14px;text-align:center;margin:10px 0 0}
+#lb button{position:absolute;top:10px;right:14px;min-width:44px;min-height:44px;background:none;border:1px solid #666;color:#fff;font-size:22px;border-radius:50%;cursor:pointer}
+@media(max-width:900px){.logos{grid-template-columns:repeat(3,minmax(0,1fr))}.logos .mock{grid-column:1/-1}.evo{grid-template-columns:minmax(0,1fr)}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.intro,.manifesto .wrap,.proj-head{grid-template-columns:minmax(0,1fr)}.g3{grid-template-columns:minmax(0,1fr)}.spread{grid-template-columns:repeat(2,minmax(0,1fr))}.spread figure:first-child{grid-column:1/-1}}
+@media(max-width:480px){.g2{grid-template-columns:minmax(0,1fr)}.logos{grid-template-columns:repeat(2,minmax(0,1fr))}nav div{gap:2px 14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Grace McGlashan</b><div><a href="#about">About</a><a href="#manifesto">Manifesto</a><a href="#align">Align Within</a><a href="#cats">CATS</a></div></div></nav>
+
+<header class="band hero"><div class="wrap">
+<h1>Grace McGlashan</h1>
+<div class="sub"><span>Visual Communication &amp; Advocacy portfolio</span><span>Tulane University, Fall 2026</span></div>
+<div class="spread">
+<figure><img src="img/a-billboard.jpg" alt="Align Within billboard mockup on a vine-covered wall"><figcaption>Align Within billboard</figcaption></figure>
+<figure><img src="img/a-flyer-front.jpg" alt="Align Within flyer front"><figcaption>Align Within flyer</figcaption></figure>
+<figure><img src="img/c-env2.jpg" alt="CATS wall graphic reading Connect. Grow. Thrive."><figcaption>CATS environment design</figcaption></figure>
+</div>
+</div></header>
+
+<section class="band" id="about" style="border-top:1px solid var(--line)"><div class="wrap intro">
+<div>
+<h2>About me</h2>
+<p>I'm Grace McGlashan, a senior at Tulane University in New Orleans, majoring in Psychology with minors in Design and SLAM. I grew up in Marin County, California. My work sits where my fields of study meet: understanding why people feel and act the way they do, and using design to reach them.</p>
+<p>My interest in visual storytelling started in high school with the Academy of Integrated Humanities and New Media, where I filmed and edited short documentaries on topics including surf therapy, roller derby, and small businesses in my hometown. That experience taught me that good design starts with listening to the people you're designing for.</p>
+<p>Since then, I've worked across interiors, marketing, and communications. At Ken Fulk and Heidi Toll Design in Los Angeles, I researched design trends, sourced furniture and materials within client budgets, and helped shape cohesive spaces through texture, tone, and style. At Freuds Group in New York, I worked in marketing and PR, producing media digests for global clients and researching sustainability practices across major companies. Studying fashion and business in Paris and marketing at the London School of Economics pushed me to build brand concepts from the ground up.</p>
+<p>I'm drawn to work that is both beautiful and useful. Psychology gives me a framework for understanding audiences, and design gives me the tools to communicate with them clearly and with care. Whether it's a brand identity, a printed piece, or a physical space, I want people to feel welcomed and understood when they encounter my work.</p>
+<p>After graduating in spring 2027, I hope to work in New York in consumer insights, marketing, or brand strategy, and eventually build a brand of my own rooted in sustainability and community.</p>
+</div>
+<div>
+<h2>Course takeaways</h2>
+<p>This course changed how I think about the purpose of design. I came in seeing design mainly as making things look good. I'm leaving with an understanding that visual communication is a tool for advocacy: it can lower barriers, shift perceptions, and make people feel that something is meant for them.</p>
+<p>The biggest lesson was that every choice carries meaning. Typeface, color, imagery, and even the words in a tagline shape who feels included. Revising Align Within taught me to cut language that was too literal and to let the visuals carry the message. Working with CATS taught me that designing for a real client means listening first. Their needs, their community, and how their space feels to the people who use it mattered more than my own preferences.</p>
+<p>I also learned to value process. My strongest final pieces came from sketches, critiques, and versions I eventually threw away.</p>
+</div>
+</div></section>
+
+<section class="band manifesto" id="manifesto"><div class="wrap">
+<h2>Advocacy manifesto</h2>
+<div>
+<p class="lead">I believe design should open doors, not guard them.</p>
+<p>Wellness, community, and belonging are too often marketed to, and kept within reach of, people who can already afford them, rather than the people who need them most. Polished branding can quietly signal who a space is for and who should stay out. I want my work to do the opposite.</p>
+<p>To me, advocacy through design means three things. First, listen before creating, because the people I'm designing for know their needs better than I do. Second, make it clear and approachable, because confusing design excludes people as surely as a high price does. Third, make it feel dignified. Accessible should never mean cheap-looking, and people deserve design that treats them with care.</p>
+<p>Good design can make someone feel seen. That is the standard I want to hold my work to.</p>
+</div>
+</div></section>
+
+<section class="band align" id="align"><div class="wrap">
+<div class="proj-head">
+<div><h2>Align Within</h2><p class="kind">Cause project: brand identity and campaign</p></div>
+<div>
+<p>Align Within is a nonprofit I developed for this course, bringing low-cost yoga and mat Pilates pop-ups to partner studios, community centers, and college gyms across New Orleans. Wellness has become expensive, through memberships, boutique studios, and gear, and the people who most need stress relief are often priced out. Align removes those barriers: classes cost $5–10 on a sliding scale, need no membership or experience, and come with all equipment provided.</p>
+<p>The project started with a word map built around "exercise," which brought up money, subscriptions, and stress alongside movement and relief. Early logo sketches explored stacked balance rocks, chakra colors, and yoga poses. These became the final mark, a simple seated figure that forms the "i" in ALIGN. The first flyer and billboard were black and white. Later rounds moved to a warm, neutral palette (black, white, and a warm cream, #f2e0c5) with Baskerville and Gill Sans to feel calm, approachable, and premium without feeling exclusive. The final system includes a logo family, style guide, two-sided flyer, social posts, merchandise, and a billboard, all built around one message: peace of mind, within reach.</p>
+</div>
+</div>
+
+<h3 class="sect">Logo family &amp; mockup</h3>
+<div class="logos">
+<button class="shot"><img src="img/a-logo-circle.jpg" alt="Circular Align Within logo"></button>
+<button class="shot"><img src="img/a-logo-word.jpg" alt="Align Within wordmark"></button>
+<button class="shot"><img src="img/a-logo-mark.jpg" alt="Align logo with figure forming the i"></button>
+<button class="shot mock"><img src="img/a-logo-mockup.jpg" alt="Tote bag mockup with the circular Align Within logo"></button>
+</div>
+
+<h3 class="sect">Style sheet</h3>
+<button class="shot"><img src="img/a-style.jpg" alt="Align Within style guidelines: logo family, typography, color palette, messaging"></button>
+
+<h3 class="sect">Flyer <small>Two-sided, front and back</small></h3>
+<div class="g g3">
+<figure><button class="shot"><img src="img/a-flyer-front.jpg" alt="Flyer front: Low-cost yoga at studios near you"></button><figcaption>Front</figcaption></figure>
+<figure><button class="shot"><img src="img/a-flyer-back.jpg" alt="Flyer back: Pursuing peace of mind is a right, not a luxury"></button><figcaption>Back</figcaption></figure>
+<figure><button class="shot"><img src="img/a-flyer-mockup.jpg" alt="Flyer mockup in a display stand"></button><figcaption>Mockup</figcaption></figure>
+</div>
+
+<h3 class="sect">Social mockups</h3>
+<button class="shot"><img src="img/a-social.jpg" alt="Four Instagram post mockups for ALIGNwithin"></button>
+
+<h3 class="sect">Billboard mockup</h3>
+<button class="shot"><img src="img/a-billboard.jpg" alt="Align Within billboard: Peace of mind, within reach"></button>
+
+<h3 class="sect">Process <small>Idea mapping, sketches, alternate versions</small></h3>
+<div class="g g2">
+<figure><button class="shot"><img src="img/p-wordmap.jpg" alt="Hand-drawn word map around the word Exercise"></button><figcaption>Word map</figcaption></figure>
+<figure><button class="shot"><img src="img/p-sketches.jpg" alt="Logo sketches: balance rocks, yoga poses, chakra colors"></button><figcaption>Logo sketches</figcaption></figure>
+<figure><button class="shot"><img src="img/p-mood.jpg" alt="Mood board with candles, balance stones, weights and chakra colors"></button><figcaption>Mood board</figcaption></figure>
+<figure><button class="shot"><img src="img/p-logo-alt.jpg" alt="Earlier logo versions with textured mark on tees and a tote"></button><figcaption>Earlier logo versions and merchandise</figcaption></figure>
+</div>
+<h3 class="sect" style="font-size:clamp(22px,2.4vw,28px)">Flyer evolution</h3>
+<div class="evo">
+<div><h4>First version</h4><div class="pair"><button class="shot"><img src="img/p-v1-front.jpg" alt="First flyer front, black and white"></button><button class="shot"><img src="img/p-v1-back.jpg" alt="First flyer back, black and white"></button></div></div>
+<div><h4>Second version</h4><div class="pair"><button class="shot"><img src="img/p-v2-front.jpg" alt="Second flyer front"></button><button class="shot"><img src="img/p-v2-back.jpg" alt="Second flyer back"></button></div></div>
+<div><h4>Final</h4><div class="pair"><button class="shot"><img src="img/a-flyer-front.jpg" alt="Final flyer front"></button><button class="shot"><img src="img/a-flyer-back.jpg" alt="Final flyer back"></button></div></div>
+</div>
+<h3 class="sect" style="font-size:clamp(22px,2.4vw,28px)">Billboard evolution</h3>
+<div class="g g2">
+<figure><button class="shot"><img src="img/p-v1-billboard.jpg" alt="First billboard, black and white"></button><figcaption>First version</figcaption></figure>
+<figure><button class="shot"><img src="img/a-billboard.jpg" alt="Final billboard"></button><figcaption>Final</figcaption></figure>
+</div>
+</div></section>
+
+<section class="band cats" id="cats"><div class="wrap">
+<div class="proj-head">
+<div><h2>Connection Across the Spectrum</h2><p class="kind">Pro Bono, Non Sibi: environment design for CATS</p></div>
+<div>
+<p>Connection Across the Spectrum (CATS) is a New Orleans-area nonprofit offering social, life-skills, and community programs for autistic and neurodivergent children, teens, and young adults. Through our class's Pro Bono, Non Sibi service-learning project, I worked on the environmental design team to refresh CATS's upstairs office space, which the clients described as very white and bland.</p>
+<p>My goal was to bring CATS's brand into the room so it would feel warm, welcoming, and recognizable. I designed two wall graphic concepts using flowing, rounded lines in the brand's blue, orange, teal, and navy, one spelling out "CONNECTIONS" and one featuring the tagline "Connect. Grow. Thrive." I also explored a calming constellation nook and designed a two-sided drop card introducing CATS's programs. Throughout the project, I focused on consistency, so participants would recognize the brand from event to event and feel comfortable in the space.</p>
+</div>
+</div>
+
+<h3 class="sect">Environment design <small>Upstairs office</small></h3>
+<div class="g g2">
+<figure><button class="shot"><img src="img/c-env1.jpg" alt="Wall graphic with rounded colored lines spelling CONNECTIONS"></button><figcaption>Concept 1: "Connections"</figcaption></figure>
+<figure><button class="shot"><img src="img/c-env2.jpg" alt="Wall graphic with rounded lines and the tagline Connect. Grow. Thrive."></button><figcaption>Concept 2: "Connect. Grow. Thrive."</figcaption></figure>
+</div>
+
+<h3 class="sect">Drop card <small>Front and back</small></h3>
+<div class="g g2">
+<button class="shot"><img src="img/c-drop-front.jpg" alt="CATS drop card front: Connect. Grow. Thrive."></button>
+<button class="shot"><img src="img/c-drop-back.jpg" alt="CATS drop card back: Where Connection Happens"></button>
+</div>
+<p class="note">The CATS logo shown on the drop card belongs to CATS.</p>
+
+<h3 class="sect">Process</h3>
+<div class="g g3">
+<figure><button class="shot"><img src="img/cp-ideas.jpg" alt="Idea board with inspiration images and client notes"></button><figcaption>Initial ideas and inspiration</figcaption></figure>
+<figure><button class="shot"><img src="img/cp-nook.jpg" alt="Constellation mural concept for a reading nook"></button><figcaption>First nook concept: constellation mural</figcaption></figure>
+<figure><div class="g g2" style="gap:8px"><button class="shot"><img src="img/cp-drop-front.jpg" alt="Earlier drop card front"></button><button class="shot"><img src="img/cp-drop-back.jpg" alt="Earlier drop card back"></button></div><figcaption>Earlier drop card</figcaption></figure>
+</div>
+</div></section>
+
+<footer class="band" style="padding-block:28px"><div class="wrap"><span>Grace McGlashan</span><span>Visual Communication &amp; Advocacy, Tulane University, Fall 2026</span></div></footer>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Enlarged image"><button id="lbx" aria-label="Close">×</button><div><img id="lbi" alt=""><p id="lbc"></p></div></div>
+
+<script>
+{
+const lb=document.getElementById('lb'),li=document.getElementById('lbi'),lc=document.getElementById('lbc');
+let last=null;
+const close=()=>{lb.classList.remove('on');li.src='';if(last)last.focus()};
+document.querySelectorAll('.shot').forEach(b=>{b.type='button';b.setAttribute('aria-label','Enlarge: '+(b.querySelector('img')?.alt||''));b.addEventListener('click',()=>{const im=b.querySelector('img');last=b;li.src=im.src;li.alt=im.alt;lc.textContent=im.alt;lb.classList.add('on');document.getElementById('lbx').focus()})});
+document.getElementById('lbx').addEventListener('click',close);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&lb.classList.contains('on'))close()});
+}
+</script>
+</body>
+</html>
